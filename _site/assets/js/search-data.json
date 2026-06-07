@@ -1,0 +1,51 @@
+{"0": {
+    "doc": "About",
+    "title": "About",
+    "content": "MSc Robotics student and robotics simulation engineer. Interested in robot learning, simulation, ROS, Isaac Lab, and world models. ",
+    "url": "/about.html",
+    
+    "relUrl": "/about.html"
+  },"1": {
+    "doc": "Build Log",
+    "title": "Build Log",
+    "content": "Weekly updates. ",
+    "url": "/build-log/",
+    
+    "relUrl": "/build-log/"
+  },"2": {
+    "doc": "Research",
+    "title": "Research",
+    "content": "Research directions and notes. ",
+    "url": "/research/",
+    
+    "relUrl": "/research/"
+  },"3": {
+    "doc": "Projects",
+    "title": "Projects",
+    "content": "Current projects. ",
+    "url": "/projects/",
+    
+    "relUrl": "/projects/"
+  },"4": {
+    "doc": "Home",
+    "title": "Pranav Shirgur",
+    "content": "Robotics simulation engineer. Current focus: . | Robot learning | Isaac Lab | ROS | Physics-aware world models | Contact-rich manipulation | . Welcome to my research notebook and build log. ",
+    "url": "/#pranav-shirgur",
+    
+    "relUrl": "/#pranav-shirgur"
+  },"5": {
+    "doc": "Home",
+    "title": "Home",
+    "content": " ",
+    "url": "/",
+    
+    "relUrl": "/"
+  },"6": {
+    "doc": "Physics-Aware World Models",
+    "title": "Physics-Aware World Models",
+    "content": "Notes and experiments. ",
+    "url": "/research/world-models.html",
+    
+    "relUrl": "/research/world-models.html"
+  }
+}
