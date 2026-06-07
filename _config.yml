@@ -1,0 +1,16 @@
+title: Pranav Shirgur
+description: Robotics, simulation, robot learning and world models.
+
+theme: just-the-docs
+
+url: https://5hirgur.github.io
+
+search_enabled: true
+
+color_scheme: dark
+
+aux_links:
+  GitHub:
+    - https://github.com/5hirgur
+
+nav_sort: case_sensitive
